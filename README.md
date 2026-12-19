@@ -1,21 +1,42 @@
+
+
 # Hi, I'm Rahmeen 👋
 
-Self-taught AI / Generative AI Developer based in Peterborough, UK 🇬🇧
+Self-taught Python Developer based in Peterborough, UK 🇬🇧, focused on backend development and working towards a career in AI and Data Analytics.
 
-## 🚀 What I build
-I build practical AI applications using RAG pipelines, LangChain, FAISS, 
-and Google Gemini — turning LLM concepts into working tools.
+## 🚀 What I Build
 
-## 🔧 Tech I work with
-- **Languages:** Python
-- **AI/GenAI:** LangChain, LangGraph, Gemini API, RAG, Vector Search (FAISS)
-- **Frameworks:** Streamlit, Flask
-- **Tools:** Git, HuggingFace, DuckDuckGo Search API
+I build Python-based applications, REST APIs and database-driven systems to solve real-world problems.
+
+## 🛠️ Technical Skills
+
+- **Programming:** Python, OOP
+- **Databases:** SQL, MySQL, SQLAlchemy Core & ORM
+- **Backend Development:** FastAPI, REST APIs, Pydantic
+- **Development Practices:** Data Validation, Exception Handling, Debugging, Transaction Management
+- **Tools:** Git, GitHub, VS Code, Swagger UI
+
+## 🌱 Currently Exploring
+
+- Artificial Intelligence & Generative AI
+- Data Analytics
+- LangChain & LangGraph
+- RAG & Vector Databases
+- Machine Learning
+- Software Architecture
 
 ## 📌 Featured Projects
-- 🧭 [compass-research-agent](https://github.com/Rahmeen-R/compass-research-agent) — Multi-agent research assistant (LangGraph)
-- 📚 [smart-study-buddy-agentic-rag](https://github.com/Rahmeen-R/smart-study-buddy-agentic-rag) — Agentic RAG document assistant
-- 🎤 [AI_Interview_Practice](https://github.com/Rahmeen-R/AI_Interview_Practice) — AI-powered interview prep tool
 
-## 📫 Let's connect
-Open to AI Engineer / GenAI Developer roles in the UK 🇬🇧
+- **HerShield** — Job Scam Detection & Risk Analysis
+- **SafeRoute** — Community Safety Reporting API (Hackathon Team Project)
+- **Digital Evidence Investigator** — Digital File Integrity Verification
+- **Financial Risk & Fraud Intelligence** — Transaction Risk Analysis
+- **Smart Inventory & Order Management** — Inventory and Order Processing System
+
+## 💼 Career Goals
+
+Seeking internship and entry-level opportunities to strengthen my technical skills, gain industry experience and contribute to real-world projects.
+
+## 🤝 Connect With Me
+
+[LinkedIn](https://www.linkedin.com/in/rahmeen-rajpoot-677b5b3b6)
